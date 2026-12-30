@@ -68,3 +68,7 @@ Scraping Google Maps may go against Google's Terms of Service. This project is m
 ## License
 
 [MIT](LICENSE)
+
+## Author
+
+Built by [Emanuel Cejas](https://emanuelcejas.vercel.app) — Senior Product Engineer, Buenos Aires.
